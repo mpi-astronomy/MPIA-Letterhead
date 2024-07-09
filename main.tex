@@ -1,0 +1,98 @@
+% MPIA Cover Letter Template
+% By Raphael E. Hviding
+
+\documentclass[a4paper,12pt]{article}
+
+% Packages
+\usepackage[right=1in,left=1in,bottom=0.5in,top=0.5in]{geometry} % Margins
+\usepackage[hidelinks]{hyperref} % Make things links
+\usepackage{tcolorbox} % Colored boxes
+\usepackage{datetime} % Print out today's day
+\usepackage{graphicx} % Figures
+\usepackage{fontspec} % Signature
+\usepackage{wrapfig} %  Wrapped Figure
+\usepackage{lipsum} % Lorem Ipsum (For template text)
+\usepackage{color} % Define colors
+
+% Redefine today command
+\renewcommand{\today}{%
+  \dayofweekname{\day}{\month}{\year}, % Day of the week
+  \monthname\ \ordinaldate{\day},\ \number\year
+  } % Month, day with ordinal suffix, and year
+
+
+% MPIA Brand Color
+\definecolor{mpiablue}{HTML}{3366CC}
+
+% Line spacing
+\setlength{\parindent}{0pt} % Paragraph indentation
+\setlength{\parskip}{1em} % Vertical space between paragraphs
+
+\begin{document}
+
+% No Line Numbers
+\pagestyle{empty}
+
+% Header
+{
+\begin{wrapfigure}{R}{75pt}
+\includegraphics[height=75pt]{MPIA-Logo2005-pf.eps}
+\end{wrapfigure}
+$ $ \newline % Skip one line at the start
+\color{mpiablue}
+\Large
+\textbf{Max-Planck-Institut f\"ur Astronomie}\\
+\normalsize
+Title Your Name\\
+Group
+\newline
+\tiny
+Max-Planck-Institut f\"ur Astronomie \textbullet Königstuhl 17 \textbullet 69117 Heidelberg
+}
+
+\hfill
+
+% Today's Date and Location
+\begin{flushright}
+\small
+Heidelberg, \today
+\end{flushright}
+\bigskip
+
+% To Field
+\begin{small}
+To Whom it May Concern \\
+Details
+\end{small}
+
+\bigskip % Vertical whitespace
+
+Dear Whom,
+
+\bigskip % Vertical whitespace
+
+% Fake content
+\lipsum[2-3] 
+
+Sincerely yours,
+
+{\setmainfont{signature.otf} \Huge Your Signature}
+
+Your Name, Title
+
+% Footer
+\vfill
+
+\begin{wrapfigure}{R}{167pt}
+\includegraphics[height=50pt]{MPG.pdf}
+\end{wrapfigure}
+{
+$ $\\
+$ $\\
+$ $\smallskip
+\small\color{mpiablue}
+\href{mailto:putemailhere}{email}\\
+\href{tel:putemailhere}{phone}
+}
+
+\end{document}
